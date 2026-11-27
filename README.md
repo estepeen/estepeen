@@ -32,7 +32,7 @@ Portfolio a případové studie: **[stepanpanek.cz](https://stepanpanek.cz)**
   Stack: Next.js, PostgreSQL/Prisma, platby přes Stripe s kreditním systémem, férová fronta úloh na pozadí, nasazování bez výpadku (blue/green) a zabezpečení (ochrana proti SSRF, 2FA, rate limiting).
 - **[Vortex Komise](https://stepanpanek.cz/projekty/vortex/)** – komisní systém pro tenisky a sběratelské karty, napojený na Shopify.
 - **[Diskov tickets](https://stepanpanek.cz/projekty/diskov/)** – vlastní vstupenková platforma: prodej, administrace, PWA skener vstupenek.
-- **Vedlejší projekty** – vlastní domácí asistent, experimentální krypto trading boti v Pythonu, Rustu a Go a Discord boti v JS (třeba [skadi](https://github.com/estepeen/skadi)).
+- **Vedlejší projekty** – vlastní home assistant, experimentální krypto trading boti (Python, Rust a Go) a Discord boti v JS (třeba [skadi](https://github.com/estepeen/skadi)).
 
 #### Jak pracuji
 
